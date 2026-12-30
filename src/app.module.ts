@@ -16,6 +16,7 @@ import { WinstonModule } from 'nest-winston'
 import { Console } from 'winston/lib/winston/transports'
 import * as winston from 'winston'
 import { utilities } from 'nest-winston'
+import { ArticleModule } from './article/article.module'
 import 'winston-daily-rotate-file'
 
 @Module({
@@ -71,6 +72,7 @@ import 'winston-daily-rotate-file'
     DemoModule,
     RoleModule,
     AuthModule,
+    ArticleModule,
   ],
   controllers: [AppController],
   providers: [
